@@ -11,3 +11,4 @@
 | https://github.com/github/awesome-copilot | `72b50b3a8e3730d0d4f715cb8202740894414f74` |
 | https://github.com/coreyhaines31/marketingskills | `52e78c716af775e50b80f72025413872aa0b09b5` |
 | https://github.com/browser-use/video-use | `43cfc566833548093455c9d4a46bd69913b7e552` |
+| https://github.com/kar2phi/video-lens | `f7e56e5138e1e28fb2d7ddbe6fd279f59b27ef43` |
